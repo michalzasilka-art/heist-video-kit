@@ -6,7 +6,7 @@ import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(
 CUT = json.load(open(ARG.get("cut", os.path.join(os.path.dirname(os.path.abspath(__file__)), "cut.json")), encoding="utf8")); D = {s["src"]: round(s["z"] - s["a"], 4) for s in CUT["S"]}
 F = Film(exposure=.30); evening(F); street(F, -240, 190, lit=6); F.near = .8; X = Fx(F); K3 = three(F)
 clutter(F, [("crate", 15.8, -18, 12), ("crate", 15.6, -21.4, -8), ("crate", -16, 12, 20), ("bin", -16, -30, 0), ("bin", -15.8, 30, 0), ("hydrant", 15, 6, 0), ("hydrant", -15, -52, 0), ("crate", 16, -60, 30), ("bin", 16, 40, 0), ("cone", 9.5, -62, 0), ("cone", 11, -58, 20), ("barrier", -9.2, -70, 8)])
-A = hero(F); BG = bag(F); onback(A, BG); G = [officer(F, f"Officer{i}") for i in range(2)]; C = [Car(F).siren() for _ in range(4)]; HL = C[0].beams(4000)
+A = hero(F); BG = bag(F); onback(A, BG); G = [officer(F, f"Officer{i}") for i in range(2)]; C = [Car(F).siren() for _ in range(4)]; C[0].beams(4000)
 clear = lambda: wipe(F, X, lambda: away(A, *G), lambda: [c.away() for c in C]); clear(); RUN = 28      # studs a second
 def runs(A, t, at, yaw=0, look="Hips:0,0,0", f=2.7, tilt=(0, 0), ph=0): act(A, t, [(0, 0, look)], add=run(t + ph, f)); place(A, at, yaw, tilt)
 def notes(z, t0=-.8, t1=1.2, n=60, seed=1, v=RUN, **k): return Money(F, lambda T: (0, 4.4, z(T) + 1.5), t0, t1, n=n, vel=lambda T: (0, 0, -v), seed=seed, **{**dict(spread=5, up=(4, 12), carry=.35, size=(.5, .85), life=1.5), **k})
