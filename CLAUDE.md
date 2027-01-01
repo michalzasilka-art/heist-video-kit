@@ -1,6 +1,6 @@
 # Heist video kit
 
-Private toolkit for the Heist City 2 team: vertical action films for the Roblox game, made with Blender and code.
+Toolkit for the Heist City 2 team: vertical action films for the Roblox game, made with Blender and code.
 
 **For every film, hero or cut use the skill `heist-video`** (`.claude/skills/heist-video/SKILL.md`). It starts with one question: which hero. Before you write a picture or a sentence read its `references/style.md` and `references/facts.md`.
 
