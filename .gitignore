@@ -1,0 +1,15 @@
+node_modules/
+build/
+out/
+cut.json
+config.json
+__pycache__/
+*.pyc
+*.blend1
+fonts/*.ttf
+fonts/*.otf
+models/*
+!models/README.md
+**/voice/*.wav
+**/voice/*.mp3
+.env

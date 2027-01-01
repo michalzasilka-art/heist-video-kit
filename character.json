@@ -1,0 +1,10 @@
+{
+  "preset": "green",
+  "name": "Green",
+  "mask": "#16C95C",
+  "tie": "#16C95C",
+  "letters": "#3DE87F",
+  "suit": "#1A1B22",
+  "shirt": "#F1F4FA",
+  "notes": ""
+}

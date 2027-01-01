@@ -1,0 +1,4 @@
+{
+  "green": { "name": "Green", "mask": "#16C95C", "tie": "#16C95C", "letters": "#3DE87F", "suit": "#1A1B22", "shirt": "#F1F4FA" },
+  "blue": { "name": "Blue", "mask": "#2F9BF0", "tie": "#4FB0FF", "letters": "#45B4FF", "suit": "#1A1B22", "shirt": "#F1F4FA" }
+}
