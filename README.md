@@ -1,6 +1,6 @@
 # Heist video kit
 
-Private toolkit for the Heist City 2 team.
+Toolkit of the Heist City 2 team.
 
 You tell Claude Code an idea, and it makes a vertical action film in the look of the game: blocky hero with a mask, big 3D words in the scene, chase, own sounds, own music. Everything is made on your PC. Nothing is uploaded.
 
