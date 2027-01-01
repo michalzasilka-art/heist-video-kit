@@ -92,8 +92,8 @@ class Fx:
     def boom(s, at, t0, size=6, seed=1, sparks=30, clods=0, floor=None, axis=(0, 1, 0), cone=180, sz=1, dark=1):
         """a hot explosion: white core, yellow and orange fire in many small balls, black smoke, sparks, pieces"""
         k = size / 6; K, k = k, k * sz; s.flash(at, t0, size * .8, .10); a = dict(axis=axis, cone=cone)
-        s.burst(PUFF, at, t0, n=26, speed=(8 * K, 34 * K), size=(.5 * k, 1.3 * k), life=(.16, .36), tint=("#FFD23A", 3), seed=seed, **a); s.burst(PUFF, at, t0 + .02, n=46, speed=(12 * K, 50 * K), size=(.5 * k, 1.5 * k), life=(.3, .65), tint=("#FFA000", 1.7), seed=seed + 1, spin=160, **a)
-        s.burst(PUFF, at, t0 + .05, n=44, speed=(16 * K, 60 * K), size=(.5 * k, 1.6 * k), life=(.4, .85), tint=("#FF7800", 1.1), seed=seed + 2, spin=160, **a); s.burst(PUFF, at, t0 + .12, n=int(54 * dark), speed=(16 * K, 62 * K), size=(.8 * k, 2.4 * k), life=(.8, 1.7), tint=("#17151A", 0), seed=seed + 3, drift=(0, 3 * k, 0), spin=110, **a)
+        s.burst(PUFF, at, t0, n=26, speed=(8 * K, 34 * K), size=(.5 * k, 1.3 * k), life=(.16, .36), tint=("#FFD23A", 3), seed=seed, **a); s.burst(PUFF, at, t0 + .02, n=46, speed=(12 * K, 50 * K), size=(.5 * k, 1.5 * k), life=(.3, .65), tint=("#FF9000", 1.15), seed=seed + 1, spin=160, **a)
+        s.burst(PUFF, at, t0 + .05, n=44, speed=(16 * K, 60 * K), size=(.5 * k, 1.6 * k), life=(.4, .85), tint=("#FF6400", .75), seed=seed + 2, spin=160, **a); s.burst(PUFF, at, t0 + .12, n=int(54 * dark), speed=(16 * K, 62 * K), size=(.8 * k, 2.4 * k), life=(.8, 1.7), tint=("#17151A", 0), seed=seed + 3, drift=(0, 3 * k, 0), spin=110, **a)
         s.burst(["Spark"], at, t0, n=sparks, speed=(40 * k, 110 * k), size=(.2 * k, .6 * k), life=(.4, 1.0), g=50 * k, drag=1.6, seed=seed + 4, **a)
         if clods: s.burst(CLOD, at, t0, n=clods, speed=(26 * k, 75 * k), size=(.2 * k, .8 * k), life=(.9, 1.7), g=60 * k, drag=.8, seed=seed + 5, axis=axis, cone=min(cone, 110), floor=floor, spin=900, tint=("#23232B", 0))
     def fire(s, at, on, size=1.0, n=4, seed=1, down=False):

@@ -10,7 +10,7 @@ def hook(t, u):                                  # t = seconds, u = 0..1. Put EV
     eye = (-3, 1.6, z - 12); K3((0, 0, z), eye); F.look(eye, (0, 4, z), 58, roll=4, shake=.06, t=t)
 F.shoot("hook", 1.2, hook)                       # the name is the same as in cut.js
 ```
-Pictures of one shot must not depend on the picture before: the drafts jump in time.
+Make `Film(...)` first, before any figure or thing: it starts with an empty scene. Pictures of one shot must not depend on the picture before: the drafts jump in time.
 
 ## Camera, light, place
 - `F.look(eye, to, angle, roll=, shake=, t=)`. `track(t, [(0, a), (.8, b)])` moves a number softly (`, lin` = evenly), `ease out into back bump(t, a, b) spring lin mix wob` are the curves. `jolt(t, t0, strength, fall)` for hits.

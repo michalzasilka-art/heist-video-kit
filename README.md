@@ -6,7 +6,7 @@ You tell Claude Code an idea, and it makes a vertical action film in the look of
 
 ## Install once
 1. **Blender 5.2 or newer**: https://www.blender.org/download/
-2. **Node.js 18 or newer**: https://nodejs.org
+2. **Node.js 20 or newer**: https://nodejs.org
 3. **Microsoft Edge or Google Chrome** (you have one already)
 4. **Claude Code**: https://claude.com/claude-code
 5. In this folder: `npm install`, then `node tools/make.cjs doctor`. It tells you what is missing.
@@ -14,7 +14,7 @@ You tell Claude Code an idea, and it makes a vertical action film in the look of
 Better letters: two free fonts, see [fonts/README.md](fonts/README.md). Blender in an unusual place: copy `config.example.json` to `config.json` and write the path there.
 
 ## Your first film in 5 steps
-1. Run the example: `node tools/make.cjs example`. After some minutes you have `example/street-chase/out/film.mp4`. Bigger: add `w=1080`.
+1. Run the example: `node tools/make.cjs example`. After about 5 minutes (on a middle-class graphics card) you have `example/street-chase/out/film.mp4`. Bigger: add `w=1080`.
 2. Open Claude Code in this folder and write: **"Make a film: ..."** and your idea.
 3. It asks which hero: **green** (yours), **blue**, or a new one that you describe.
 4. Look at the shot list, then at the small drafts. Say what you want different. This is fast and cheap.

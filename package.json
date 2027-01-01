@@ -4,6 +4,6 @@
   "private": true,
   "description": "Vertical films in the look of Heist City 2: Blender, sound made by code, cutting, mp4",
   "scripts": { "doctor": "node tools/make.cjs doctor", "example": "node tools/make.cjs example", "still": "node tools/make.cjs still" },
-  "engines": { "node": ">=18" },
+  "engines": { "node": ">=20" },
   "dependencies": { "playwright-core": "^1.48.0" }
 }

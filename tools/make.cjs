@@ -14,7 +14,7 @@ const py = (script, ...a) => { const p = K.python(); return p ? run(p, [script, 
 const node = (script, ...a) => run(process.execPath, [script, ...a]);
 function doctor() {
   let bad = 0; const test = (n, f) => { try { console.log('  ok   ' + n + ': ' + f()); } catch (e) { bad++; console.log('  NO   ' + n + ': ' + e.message.split('\n')[0]); } };
-  test('Node', () => { if (+process.versions.node.split('.')[0] < 18) throw new Error('version 18 or newer, here is ' + process.versions.node); return process.versions.node; });
+  test('Node', () => { if (+process.versions.node.split('.')[0] < 20) throw new Error('version 20 or newer, here is ' + process.versions.node); return process.versions.node; });
   test('playwright-core', () => { try { return require('playwright-core/package.json').version; } catch { throw new Error('run "npm install" in this folder'); } });
   test('Blender', () => { const b = K.blender(), v = spawnSync(b, ['--version'], { encoding: 'utf8' }).stdout.split('\n')[0].trim(); if (parseFloat(v.replace(/\D+/, '')) < 5.2) throw new Error(v + ' is too old, 5.2 or newer is needed'); return v + '  ' + b; });
   test('Python of Blender', () => K.python() || 'not found, the sound runs inside Blender instead'); test('Browser', () => JSON.stringify(K.browser()));
